@@ -1,0 +1,85 @@
+/* BookVerse Design System Tokens */
+
+:root {
+  --primary: #7c3aed;
+  --primary-hover: #6d28d9;
+  --primary-deep: #4c1d95;
+  --indigo: #4338ca;
+  --primary-soft: #f3e8ff;
+  --primary-rgb: 124, 58, 237;
+
+  --bg-app: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f1f5f9;
+  --bg-hover: #f8fafc;
+
+  --text-main: #172554;
+  --text-secondary: #64748b;
+  --text-muted: #64748b;
+
+  --success: #16a34a;
+  --success-soft: #dcfce7;
+  --gold: #f59e0b;
+  --gold-soft: #fef3c7;
+  --info: #2563eb;
+  --info-soft: #dbeafe;
+  --warning: #ea580c;
+  --warning-soft: #ffedd5;
+  --danger: #dc2626;
+  --danger-soft: #fee2e2;
+
+  --border-color: #e2e8f0;
+  --border-subtle: #f1f5f9;
+
+  --shadow-xs: 0 1px 2px rgba(23, 37, 84, 0.05);
+  --shadow-sm: 0 3px 10px rgba(23, 37, 84, 0.06);
+  --shadow-md: 0 10px 26px rgba(23, 37, 84, 0.08);
+  --shadow-lg: 0 20px 48px rgba(76, 29, 149, 0.14);
+
+  --sidebar-width: 264px;
+  --header-height: 70px;
+  --card-padding: 20px;
+  --content-padding: 26px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Manrope', 'Inter', sans-serif;
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme='dark'] {
+  --bg-app: #0b1120;
+  --bg-surface: #111827;
+  --bg-surface-muted: #1e293b;
+  --bg-hover: #1f2937;
+  --text-main: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #94a3b8;
+
+  --primary-soft: rgba(124, 58, 237, 0.2);
+  --success-soft: rgba(22, 163, 74, 0.18);
+  --gold-soft: rgba(245, 158, 11, 0.18);
+  --info-soft: rgba(37, 99, 235, 0.18);
+  --warning-soft: rgba(234, 88, 12, 0.18);
+  --danger-soft: rgba(220, 38, 38, 0.18);
+
+  --border-color: #1f2937;
+  --border-subtle: #1e293b;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.38);
+  --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.6);
+}
+
+[data-density='compact'] {
+  --card-padding: 14px;
+  --content-padding: 18px;
+}
